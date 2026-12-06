@@ -91,7 +91,7 @@ li.tx:first-child{border-top:0;padding-top:0}
 <div class="wrap">
   <header>
     <h1>Catatan Keuangan</h1>
-    <input type="month" id="bulan" aria-label="Pilih bulan">
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><button type="button" id="pasang" hidden style="min-height:44px;border:0;border-radius:10px;padding:0 14px;background:var(--in);color:#fff;font-weight:600;cursor:pointer">Pasang aplikasi</button><input type="month" id="bulan" aria-label="Pilih bulan"></div>
   </header>
 
   <section class="hero" aria-live="polite">
@@ -258,6 +258,14 @@ li.tx:first-child{border-top:0;padding-top:0}
 
   $("bulan").addEventListener("change", function(){ armed = null; render(); });
   render();
+})();
+</script>
+<script>
+(function(){
+  var ev=null,b=document.getElementById("pasang");
+  window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();ev=e;b.hidden=false});
+  b.addEventListener("click",function(){if(!ev)return;ev.prompt();ev.userChoice.then(function(){ev=null;b.hidden=true})});
+  window.addEventListener("appinstalled",function(){b.hidden=true});
 })();
 </script>
 <script>

@@ -1,4 +1,5 @@
 {
+  "id": "./index.html",
   "name": "Catatan Keuangan",
   "short_name": "Keuangan",
   "description": "Catat pemasukan dan pengeluaran, bisa dipakai offline.",
