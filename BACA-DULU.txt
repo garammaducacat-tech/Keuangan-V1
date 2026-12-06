@@ -1,0 +1,17 @@
+CATATAN KEUANGAN (PWA) - CARA PASANG
+
+Isi folder: index.html, manifest.json, sw.js, folder icons.
+Aplikasi PWA harus dibuka lewat alamat HTTPS agar bisa dipasang dan jalan offline.
+
+CARA TERMUDAH (gratis, tanpa coding):
+1. Buka https://app.netlify.com/drop  (atau Cloudflare Pages / GitHub Pages)
+2. Seret seluruh isi folder ini (hasil ekstrak zip) ke halaman tersebut.
+3. Buka alamat yang diberikan di HP Anda.
+
+PASANG DI HP:
+- Android (Chrome): menu titik tiga > "Instal aplikasi" / "Tambahkan ke layar utama".
+- iPhone (Safari): tombol Bagikan > "Tambah ke Layar Utama".
+- Laptop (Chrome/Edge): ikon instal di kolom alamat.
+
+Setelah dibuka sekali dengan internet, aplikasi tersimpan dan bisa dipakai offline.
+Data tersimpan di perangkat masing-masing (tidak ikut pindah antar perangkat).
